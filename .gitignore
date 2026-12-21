@@ -1,0 +1,11 @@
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Data: download from Kaggle (see README). Generated files are rebuilt by the notebooks.
+data/*.csv
+data/*.db
+
+# Trained model (rebuilt by notebook 04)
+models/*.joblib
